@@ -1,7 +1,10 @@
-## Hi y'all! My name is Ella, I'm a freshman CS major at UGA!
-- 🔭 I'm currently working collecting data for my AWS HoneyPot Project.
-- 🌱 I'm currently learning python, java, and cybersecurity skills!
+## Hi y'all! My name is Ella, I'm a sophomore CS student at Georgia Tech with a focus on Cybersecurity and Internetworks!
+- 🔭 I'm currently brainstorming ideas for claude plugins to help improve my company!
+- 💬 Working on an llm based waf to protect agentic endpoints, leetcode for technical interviews, and my AWS Solutions Architect
+- 🌱 I'm currently learning algorithms, AI, System design and cybersecurity.
+- 🤔 Looking for a leetcode buddy!
 - 📫 How to reach me: www.linkedin.com/in/ella-tse
+## Let's Connect!
 <!--
 **3stella25/3stella25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
