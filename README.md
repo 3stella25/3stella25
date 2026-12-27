@@ -3,7 +3,6 @@
 - 💬 Working on an llm based waf to protect agentic endpoints, leetcode for technical interviews, and my AWS Solutions Architect
 - 🌱 I'm currently learning algorithms, AI, System design and cybersecurity.
 - 🤔 Looking for a leetcode buddy!
-- 📫 How to reach me: www.linkedin.com/in/ella-tse
 ## Let's Connect!
 <!--
 **3stella25/3stella25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
